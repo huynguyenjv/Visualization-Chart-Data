@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="459f81cd-c1ff-48f3-aefc-3b6f18f78768" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../API_DOCUMENTATION.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IMPLEMENTATION_PROGRESS.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SETUP_GUIDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/MavenWrapperDownloader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/IMPORT_GUIDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README_INTELLIJ.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/CustomerNetworkApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/controller/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/controller/CsvController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/controller/CustomerController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/controller/DepartmentController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/controller/NetworkController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/controller/PotentialNeedController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/ApiResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/CsvErrorDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/CsvUploadResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/CustomerCreateDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/CustomerDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/CustomerDetailDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/CustomerUpdateDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/DepartmentDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/DepartmentStatsDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/LoginRequestDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/LoginResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/NetworkDiagramDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/PotentialNeedDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/dto/UserDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/exception/CsvProcessingException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/exception/ErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/exception/ResourceNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/exception/UnauthorizedException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/model/CsvUploadHistory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/model/Customer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/model/Department.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/model/PotentialNeed.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/model/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/repository/CsvUploadHistoryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/repository/CustomerRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/repository/DepartmentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/repository/PotentialNeedRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/security/CustomUserDetailsService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/security/JwtAuthenticationFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/security/JwtUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/service/AuthService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/service/CsvService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/service/CustomerService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/service/DepartmentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/service/NetworkDiagramService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/service/PotentialNeedService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/company/customernetwork/util/EntityMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application-prod.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/db/migration/V1__Create_initial_schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/db/migration/V2__Insert_seed_data.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/application-prod.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/CustomerNetworkApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/config/CorsConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/config/SecurityConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/controller/AuthController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/controller/CsvController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/controller/CustomerController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/controller/DepartmentController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/controller/NetworkController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/controller/PotentialNeedController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/ApiResponse$ApiResponseBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/ApiResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CsvErrorDTO$CsvErrorDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CsvErrorDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CsvUploadResponseDTO$CsvUploadResponseDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CsvUploadResponseDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CustomerCreateDTO$CustomerCreateDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CustomerCreateDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CustomerDTO$CustomerDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CustomerDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CustomerDetailDTO$CustomerDetailDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CustomerDetailDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CustomerUpdateDTO$CustomerUpdateDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/CustomerUpdateDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/DepartmentDTO$DepartmentDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/DepartmentDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/DepartmentStatsDTO$DepartmentStatsDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/DepartmentStatsDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/LoginRequestDTO$LoginRequestDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/LoginRequestDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/LoginResponseDTO$LoginResponseDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/LoginResponseDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/NetworkDiagramDTO$ConnectionDTO$ConnectionDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/NetworkDiagramDTO$ConnectionDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/NetworkDiagramDTO$CustomerNodeDTO$CustomerNodeDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/NetworkDiagramDTO$CustomerNodeDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/NetworkDiagramDTO$DepartmentNodeDTO$DepartmentNodeDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/NetworkDiagramDTO$DepartmentNodeDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/NetworkDiagramDTO$NetworkDiagramDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/NetworkDiagramDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/PotentialNeedDTO$PotentialNeedDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/PotentialNeedDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/UserDTO$UserDTOBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/dto/UserDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/exception/CsvProcessingException.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/exception/ErrorResponse$ErrorResponseBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/exception/ErrorResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/exception/GlobalExceptionHandler.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/exception/ResourceNotFoundException.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/exception/UnauthorizedException.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/CsvUploadHistory$CsvUploadHistoryBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/CsvUploadHistory.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/Customer$CustomerBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/Customer$CustomerStatus.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/Customer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/Department$DepartmentBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/Department.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/PotentialNeed$PotentialNeedBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/PotentialNeed$Priority.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/PotentialNeed$Status.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/PotentialNeed.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/User$UserBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/User$UserRole.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/model/User.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/repository/CsvUploadHistoryRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/repository/CustomerRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/repository/DepartmentRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/repository/PotentialNeedRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/repository/UserRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/security/CustomUserDetailsService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/security/JwtAuthenticationFilter.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/security/JwtUtil.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/service/AuthService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/service/CsvService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/service/CustomerService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/service/DepartmentService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/service/NetworkDiagramService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/service/PotentialNeedService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/company/customernetwork/util/EntityMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/db/migration/V1__Create_initial_schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/db/migration/V2__Insert_seed_data.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/eslint.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/postcss.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/public/vite.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/App.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/App.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/api/client.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/assets/react.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/components/customers/CustomerDetailModal.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/components/customers/CustomerModal.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/components/departments/DepartmentModal.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/components/layout/Header.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/components/layout/Layout.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/components/layout/Sidebar.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/components/opportunities/OpportunityModal.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/contexts/AuthContext.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/index.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/main.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/pages/auth/LoginPage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/pages/customers/CustomersPage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/pages/dashboard/DashboardPage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/pages/departments/DepartmentsPage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/pages/import/ImportExportPage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/pages/network/NetworkVisualizationPage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/src/pages/opportunities/OpportunitiesPage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/tailwind.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/vite.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../quick-start.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../README.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;huynguyenjv&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/huynguyenjv/Visualization-Chart-Data.git&quot;,
+    &quot;accountId&quot;: &quot;688815c5-58dc-4374-b610-2a640851ff35&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="35bpMXwiOa5yQLfB9AqwiUAnoUA" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.CustomerNetworkApplication.executor": "Run",
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Spring Boot.CustomerNetworkApplication.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/huynguyen/source/Visualization-Chart-Data/backend",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "reference.projectsettings.compiler.annotationProcessors",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/java" />
+      <recent name="$PROJECT_DIR$/src/main/java/com/company/customernetwork" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.CustomerNetworkApplication">
+    <configuration name="CustomerNetworkApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.company.customernetwork.CustomerNetworkApplication" />
+      <module name="backend" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.company.customernetwork.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application">
+      <module name="customer-network" />
+      <option name="PROGRAM_PARAMETERS" value="$MAVEN_REPOSITORY$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="backend" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="backend" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration name="CustomerNetworkApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="customer-network" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.company.customernetwork.CustomerNetworkApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.CustomerNetworkApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="459f81cd-c1ff-48f3-aefc-3b6f18f78768" name="Changes" comment="" />
+      <created>1763388577465</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763388577465</updated>
+      <workItem from="1763388578697" duration="1649000" />
+      <workItem from="1763397770470" duration="4522000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
